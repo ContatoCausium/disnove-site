@@ -102,7 +102,7 @@ function palco() {
   const sombra = $('.stage__shade'), veu = $('.stage__veil'), dica = $('.hero__hint'), pilula = $('.hero .pill');
   const letras = $$('.hero__word .wm__l > span'), texto = linhas([$('.hero__p')]);
   const player = framePlayer({ canvas: cv, base: `${BASE}frames/praia` });
-  const marco = marcos(el, { a: [0.87, 2.22], b: [2.38, 3.73], c: [3.89, 4.95], d: [5.2, 5.75], e: [6.35, 7.35], f: [7.45, U + 1] });
+  const marco = marcos(el, { a: [0.87, 2.22], b: [2.38, 3.73], c: [3.89, 4.95], d: [5.44, 5.8], e: [6.35, 7.35], f: [7.45, U + 1] });
   gsap.set(letras, { yPercent: 135 });
   let pronto = false, heroOn = false;
 
